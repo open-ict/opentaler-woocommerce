@@ -1,0 +1,15 @@
+.opentaler-box {
+  border: 1px solid #dcdcde;
+  border-radius: 8px;
+  padding: 20px;
+  margin-top: 20px;
+  background: #fff;
+}
+
+.opentaler-box code {
+  display: block;
+  word-break: break-all;
+  padding: 12px;
+  background: #f6f7f7;
+  border-radius: 6px;
+}
